@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "Task_4";
+}
+
+<h2>Task_4</h2>
+
+<h2>Simple Calculator</h2>
+<form method="post" action="@Url.Action("Task_4")">
+    <input type="number" name="num1" placeholder="Number 1" required />
+    <select name="op">
+        <option value="add">Add </option>
+        <option value="div">Divide</option>
+    </select>
+    <input type="number" name="num2" placeholder="Number 2" required />
+    <button type="submit">Calculate</button>
+</form>
+
+@if (ViewBag.Result != null)
+{
+    <h3>Result: @ViewBag.Result</h3>
+}

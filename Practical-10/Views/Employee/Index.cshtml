@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Practical-10 Task 1</h2>
+@if(TempData["Name"] != null)
+            {
+                <h2 style="color:red;">@TempData["Name"]</h2>
+            }
+else
+            {
+                <p>No Employee</p>
+            }
+<h1> </h1>
